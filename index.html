@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaTech Notification System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>NexaTech Notification System</h1>
+
+    <!-- Login Section -->
+    <div id="login">
+
+        <h3>Username</h3>
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter username"
+        >
+
+        <h3>Role</h3>
+        <select id="role">
+            <option value="Lecturer">Lecturer</option>
+            <option value="Student">Student</option>
+        </select>
+
+        <h3>Choose Server</h3>
+        <select id="server">
+            <option value="1">Server 1 (Port 3000)</option>
+            <option value="2">Server 2 (Port 3001)</option>
+        </select>
+
+        <br><br>
+
+        <button id="connectBtn">
+            Connect
+        </button>
+
+    </div>
+
+    <!-- Chat Section -->
+    <div id="chat" style="display:none;">
+
+        <h3 id="userInfo"></h3>
+
+        <h4 id="serverInfo">
+            Not Connected
+        </h4>
+
+        <hr>
+
+        <h3>Connected Users</h3>
+
+        <ul id="users"></ul>
+
+        <hr>
+
+        <h3>Messages</h3>
+
+        <div id="messages"
+             style="
+                height:300px;
+                overflow-y:auto;
+                border:1px solid #ccc;
+                padding:10px;
+                text-align:left;
+                background:#f9f9f9;
+             ">
+        </div>
+
+        <br>
+
+        <input
+            type="text"
+            id="messageInput"
+            placeholder="Type your message"
+        >
+
+        <button id="sendBtn">
+            Send
+        </button>
+
+    </div>
+
+    <script src="client.js"></script>
+
+</body>
+
+</html>

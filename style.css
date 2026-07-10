@@ -1,0 +1,271 @@
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #12051f,
+        #1f1233
+    );
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    color: white;
+
+}
+
+
+/* Title */
+
+h1 {
+
+    color: #d8b4fe;
+
+    margin-top: 40px;
+
+    font-size: 36px;
+
+    text-align: center;
+
+    width: 100%;
+
+}
+
+
+/* Main container */
+
+#login,
+#chat {
+
+    background: #1c1428;
+
+    width: 450px;
+
+    padding: 30px;
+
+    margin-top: 20px;
+
+    border-radius: 15px;
+
+    border: 1px solid #4b2c6f;
+
+    box-shadow:
+
+        0 8px 20px rgba(0,0,0,0.4);
+
+}
+
+
+
+/* Text */
+
+h3 {
+
+    color: #e9d5ff;
+
+}
+
+
+h4 {
+
+    color: #c084fc;
+
+}
+
+
+
+/* Input fields */
+
+input,
+select {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+
+    border: 1px solid #5b3a82;
+
+    background: #10091a;
+
+    color: white;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+input::placeholder {
+
+    color: #9f8bb8;
+
+}
+
+
+
+input:focus,
+select:focus {
+
+    outline: none;
+
+    border-color: #a855f7;
+
+}
+
+
+
+/* Buttons */
+
+button {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #6d28d9;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+
+
+button:hover {
+
+    background: #7c3aed;
+
+}
+
+
+
+/* Server information */
+
+#serverInfo {
+
+    background: #251638;
+
+    border: 1px solid #5b3a82;
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    text-align: center;
+
+}
+
+
+
+/* Connected users */
+
+#users {
+
+    list-style: none;
+
+    padding: 0;
+
+}
+
+
+
+#users li {
+
+    background: #26183b;
+
+    border-left: 4px solid #8b5cf6;
+
+    padding: 10px;
+
+    margin-bottom: 8px;
+
+    border-radius: 6px;
+
+}
+
+
+
+/* Messages area */
+
+#messages {
+
+    background: #0d0814;
+
+    border: 1px solid #4b2c6f;
+
+    border-radius: 10px;
+
+}
+
+
+
+/* Message bubbles */
+
+#messages p {
+
+    background: #302044;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    margin: 10px;
+
+}
+
+
+
+/* Scrollbar */
+
+#messages::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+
+#messages::-webkit-scrollbar-thumb {
+
+    background: #6d28d9;
+
+    border-radius: 10px;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:500px){
+
+    #login,
+    #chat {
+
+        width:90%;
+
+    }
+
+}
